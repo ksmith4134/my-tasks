@@ -47,6 +47,8 @@ Both routes give Codex the same brief, filled in:
 
 For a verification run, add: "This is a verification re-test after fixes for findings <numbers>."
 
+When the project runs CI on the pull/merge request, add its state for the head commit to the brief, for example "CI passed on <commit>" or "CI is still running on <commit>", so Codex can reuse it where `AGENTS.md` allows. Do not ask for local container or full-suite runs that CI already covers.
+
 Use the T3 Code route when T3 Code's `delegate_task` tool is available. Otherwise use the pull/merge request route.
 
 ### Pull/merge request route (default)

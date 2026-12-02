@@ -48,6 +48,7 @@ Set these up in each project before installing:
    - which live services or real-world actions are allowed, if any; the skills treat them as not allowed unless `AGENTS.md` or you say otherwise
    - rules for credentials and personal data
    - links to any development or testing guides
+   - whether a test run may reuse results your CI already produced for the same code, instead of running those suites again; without that, `test-plan` runs them itself
 
 4. **For `run-task`:** Claude Code and Codex, plus the Git host's CLI (`gh` for GitHub, `glab` for GitLab) installed and signed in, so the agents can open and comment on pull/merge requests.
 
