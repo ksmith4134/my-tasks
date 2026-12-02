@@ -186,7 +186,7 @@ For an authorized task:
 
 10. Keep the validation strategy in TASK.md's Plan and acceptance criteria. Record commands, outcomes, and remaining owner acceptance under Validation. Link supporting reports when present.
 
-11. Write the task's `test-plan.md`: the detailed checklist for [test-plan](../test-plan/SKILL.md), derived from the Plan's validation strategy and the acceptance criteria. For each check, give setup, steps with synthetic inputs, and expected results, and mark checks that need live services or owner authorization. It supports TASK.md and does not override it.
+11. Write the task's `test-plan.md`: the detailed checklist for [test-plan](../test-plan/SKILL.md), derived from the Plan's validation strategy and the acceptance criteria. For each check, give setup, steps with synthetic inputs, and expected results, and mark checks that need live services or owner authorization. Separate the checks that automated tests already cover, naming the test files, from those that need manual, visual, or live-service verification, so a tester does not repeat by hand what a test suite proves. It supports TASK.md and does not override it.
 
 12. Mark the task `done` only when all required work and relevant validation succeed.
 
